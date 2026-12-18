@@ -42,5 +42,4 @@ app.*.map.json
 /android/app/profile
 /android/app/release
 
-config.bat
-node_modules
+
